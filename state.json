@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-11-30T00:55:00.232857+00:00",
-    "session_phase": "afterhours"
+    "generated_at": "2026-11-30T09:00:00.231003+00:00",
+    "session_phase": "premarket"
   },
   "scanner": {
     "pi_candidates": [
@@ -526,7 +526,7 @@
       }
     ],
     "scanner_file": "scan_20261127_213001.json",
-    "scanner_age_seconds": 185099,
+    "scanner_age_seconds": 214199,
     "market_context": {
       "SPY": {
         "price": 730.51,
@@ -628,8 +628,98 @@
   },
   "calendar": {
     "earnings_yesterday_ah": [],
-    "earnings_today_bmo": [],
-    "earnings_today_ah": [],
+    "earnings_today_bmo": [
+      {
+        "symbol": "BOSC",
+        "date": "2026-11-30",
+        "hour": "bmo",
+        "eps_estimate": 0.0643,
+        "eps_actual": null,
+        "rev_estimate": 11598420,
+        "rev_actual": null,
+        "year": 2026,
+        "quarter": 3
+      },
+      {
+        "symbol": "HMR",
+        "date": "2026-11-30",
+        "hour": "bmo",
+        "eps_estimate": 0.0404,
+        "eps_actual": null,
+        "rev_estimate": 21528150,
+        "rev_actual": null,
+        "year": 2026,
+        "quarter": 3
+      }
+    ],
+    "earnings_today_ah": [
+      {
+        "symbol": "CANG",
+        "date": "2026-11-30",
+        "hour": "amc",
+        "eps_estimate": -0.1122,
+        "eps_actual": null,
+        "rev_estimate": 61049040,
+        "rev_actual": null,
+        "year": 2026,
+        "quarter": 3
+      },
+      {
+        "symbol": "MOB",
+        "date": "2026-11-30",
+        "hour": "amc",
+        "eps_estimate": null,
+        "eps_actual": null,
+        "rev_estimate": null,
+        "rev_actual": null,
+        "year": 2026,
+        "quarter": 3
+      },
+      {
+        "symbol": "NNE",
+        "date": "2026-11-30",
+        "hour": "amc",
+        "eps_estimate": -0.2842,
+        "eps_actual": null,
+        "rev_estimate": 1590750,
+        "rev_actual": null,
+        "year": 2026,
+        "quarter": 4
+      },
+      {
+        "symbol": "PXS",
+        "date": "2026-11-30",
+        "hour": "amc",
+        "eps_estimate": 0.2394,
+        "eps_actual": null,
+        "rev_estimate": 12382600,
+        "rev_actual": null,
+        "year": 2026,
+        "quarter": 3
+      },
+      {
+        "symbol": "RBRK",
+        "date": "2026-11-30",
+        "hour": "amc",
+        "eps_estimate": 0.0838,
+        "eps_actual": null,
+        "rev_estimate": 439013865,
+        "rev_actual": null,
+        "year": 2027,
+        "quarter": 3
+      },
+      {
+        "symbol": "SLP",
+        "date": "2026-11-30",
+        "hour": "amc",
+        "eps_estimate": 0.0404,
+        "eps_actual": null,
+        "rev_estimate": 17614400,
+        "rev_actual": null,
+        "year": 2026,
+        "quarter": 4
+      }
+    ],
     "econ_data_today": null,
     "fetch_status": {
       "earnings": "ok",
@@ -643,9 +733,9 @@
         "symbol": "SPY",
         "label": "S&P 500",
         "proxy_for": "ES futures / SPX",
-        "last": 728.32,
+        "last": 732.62,
         "prev_close": 716.7,
-        "change_pct": 1.62,
+        "change_pct": 2.22,
         "day_high": 729.15,
         "day_low": 719.61,
         "volume": 40502032
@@ -654,9 +744,9 @@
         "symbol": "QQQ",
         "label": "Nasdaq 100",
         "proxy_for": "NQ futures / NDX",
-        "last": 650.62,
+        "last": 657.12,
         "prev_close": 633.93,
-        "change_pct": 2.63,
+        "change_pct": 3.66,
         "day_high": 651.34,
         "day_low": 636.72,
         "volume": 35693533
@@ -665,9 +755,9 @@
         "symbol": "DIA",
         "label": "Dow Jones",
         "proxy_for": "YM futures / DJIA",
-        "last": 507.6,
+        "last": 508.56,
         "prev_close": 501.27,
-        "change_pct": 1.26,
+        "change_pct": 1.45,
         "day_high": 507.81,
         "day_low": 503.44,
         "volume": 2195208
@@ -676,9 +766,9 @@
         "symbol": "IWM",
         "label": "Russell 2000",
         "proxy_for": "RTY futures / RUT",
-        "last": 273.79,
+        "last": 275.17,
         "prev_close": 268.87,
-        "change_pct": 1.83,
+        "change_pct": 2.34,
         "day_high": 273.94,
         "day_low": 270.68,
         "volume": 16122255
@@ -700,9 +790,9 @@
         "symbol": "UNG",
         "label": "Natural gas",
         "proxy_for": "NG futures",
-        "last": 9.84,
+        "last": 9.67,
         "prev_close": 10.3,
-        "change_pct": -4.47,
+        "change_pct": -6.12,
         "day_high": 9.91,
         "day_low": 9.77,
         "volume": 8309799
@@ -711,9 +801,9 @@
         "symbol": "GLD",
         "label": "Gold",
         "proxy_for": "Gold futures",
-        "last": 334.4,
+        "last": 334.8,
         "prev_close": 327.45,
-        "change_pct": 2.12,
+        "change_pct": 2.24,
         "day_high": 334.44,
         "day_low": 331.25,
         "volume": 6741994
@@ -724,9 +814,9 @@
         "symbol": "VIXY",
         "label": "VIX (proxy)",
         "proxy_for": "^VIX (imperfect \u2014 VIX ETF has decay)",
-        "last": 21.47,
+        "last": 21.1,
         "prev_close": 23.28,
-        "change_pct": -7.77,
+        "change_pct": -9.36,
         "day_high": 23.37,
         "day_low": 21.35,
         "volume": 2186682
@@ -746,9 +836,9 @@
         "symbol": "TLT",
         "label": "20Y Treasuries",
         "proxy_for": "Long bonds \u2014 inverse to long yields",
-        "last": 81.23,
+        "last": 81.5,
         "prev_close": 82.24,
-        "change_pct": -1.23,
+        "change_pct": -0.9,
         "day_high": 81.94,
         "day_low": 81.23,
         "volume": 37463734
@@ -770,9 +860,9 @@
         "symbol": "FXI",
         "label": "China large-cap",
         "proxy_for": "HSI / CSI300",
-        "last": 31.99,
+        "last": 32.09,
         "prev_close": 31.3,
-        "change_pct": 2.2,
+        "change_pct": 2.52,
         "day_high": 32.11,
         "day_low": 31.95,
         "volume": 22137159
@@ -781,9 +871,9 @@
         "symbol": "EWY",
         "label": "South Korea",
         "proxy_for": "KOSPI",
-        "last": 135.86,
+        "last": 142.35,
         "prev_close": 129.19,
-        "change_pct": 5.16,
+        "change_pct": 10.19,
         "day_high": 136.22,
         "day_low": 132.43,
         "volume": 11862551
@@ -851,9 +941,9 @@
         "symbol": "XLE",
         "label": "Energy",
         "proxy_for": "Sector",
-        "last": 61.67,
+        "last": 62.03,
         "prev_close": 60.9,
-        "change_pct": 1.26,
+        "change_pct": 1.86,
         "day_high": 62.07,
         "day_low": 61.55,
         "volume": 20957474
@@ -862,9 +952,9 @@
         "symbol": "XLF",
         "label": "Financials",
         "proxy_for": "Sector",
-        "last": 57.16,
+        "last": 57.24,
         "prev_close": 56.51,
-        "change_pct": 1.15,
+        "change_pct": 1.29,
         "day_high": 57.34,
         "day_low": 56.89,
         "volume": 21859673
@@ -884,9 +974,9 @@
         "symbol": "SMH",
         "label": "Semis",
         "proxy_for": "PHLX SOX proxy",
-        "last": 437.3,
+        "last": 448.14,
         "prev_close": 422.46,
-        "change_pct": 3.51,
+        "change_pct": 6.08,
         "day_high": 440.26,
         "day_low": 421.85,
         "volume": 7708652
