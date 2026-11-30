@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-11-30T15:20:00.236780+00:00",
+    "generated_at": "2026-11-30T15:25:00.222179+00:00",
     "session_phase": "rth"
   },
   "scanner": {
@@ -156,7 +156,7 @@
       }
     ],
     "scanner_file": "scan_20261130_150001.json",
-    "scanner_age_seconds": 1199,
+    "scanner_age_seconds": 1499,
     "market_context": {
       "SPY": {
         "price": 730.96,
@@ -374,45 +374,45 @@
         "symbol": "SPY",
         "label": "S&P 500",
         "proxy_for": "ES futures / SPX",
-        "last": 731.09,
+        "last": 730.71,
         "prev_close": 728.32,
-        "change_pct": 0.38,
+        "change_pct": 0.33,
         "day_high": 733.47,
         "day_low": 729.72,
-        "volume": 7255282
+        "volume": 7581833
       },
       {
         "symbol": "QQQ",
         "label": "Nasdaq 100",
         "proxy_for": "NQ futures / NDX",
-        "last": 655.55,
+        "last": 655.5,
         "prev_close": 650.99,
-        "change_pct": 0.7,
+        "change_pct": 0.69,
         "day_high": 658.3,
         "day_low": 653.61,
-        "volume": 9969869
+        "volume": 10380616
       },
       {
         "symbol": "DIA",
         "label": "Dow Jones",
         "proxy_for": "YM futures / DJIA",
-        "last": 508.45,
+        "last": 508.15,
         "prev_close": 507.6,
-        "change_pct": 0.17,
+        "change_pct": 0.11,
         "day_high": 510.18,
         "day_low": 507.8,
-        "volume": 546785
+        "volume": 565213
       },
       {
         "symbol": "IWM",
         "label": "Russell 2000",
         "proxy_for": "RTY futures / RUT",
-        "last": 273.28,
+        "last": 272.99,
         "prev_close": 273.79,
-        "change_pct": -0.19,
+        "change_pct": -0.29,
         "day_high": 275.34,
         "day_low": 272.83,
-        "volume": 3541727
+        "volume": 3692378
       }
     ],
     "commodities": [
@@ -420,12 +420,12 @@
         "symbol": "USO",
         "label": "Oil (WTI proxy)",
         "proxy_for": "WTI crude",
-        "last": 139.92,
+        "last": 140.04,
         "prev_close": 137.77,
-        "change_pct": 1.56,
+        "change_pct": 1.65,
         "day_high": 141.05,
         "day_low": 139.41,
-        "volume": 681127
+        "volume": 745719
       },
       {
         "symbol": "UNG",
@@ -436,18 +436,18 @@
         "change_pct": -3.05,
         "day_high": 9.62,
         "day_low": 9.52,
-        "volume": 3306524
+        "volume": 3579066
       },
       {
         "symbol": "GLD",
         "label": "Gold",
         "proxy_for": "Gold futures",
-        "last": 333.81,
+        "last": 333.33,
         "prev_close": 334.4,
-        "change_pct": -0.18,
+        "change_pct": -0.32,
         "day_high": 335.38,
         "day_low": 331.04,
-        "volume": 1930321
+        "volume": 1989054
       }
     ],
     "vol_and_dollar": [
@@ -455,34 +455,34 @@
         "symbol": "VIXY",
         "label": "VIX (proxy)",
         "proxy_for": "^VIX (imperfect \u2014 VIX ETF has decay)",
-        "last": 20.85,
+        "last": 20.8,
         "prev_close": 21.47,
-        "change_pct": -2.89,
+        "change_pct": -3.12,
         "day_high": 21.13,
         "day_low": 20.68,
-        "volume": 875985
+        "volume": 904274
       },
       {
         "symbol": "UUP",
         "label": "US Dollar",
         "proxy_for": "DXY",
-        "last": 29.82,
+        "last": 29.83,
         "prev_close": 29.72,
-        "change_pct": 0.34,
+        "change_pct": 0.37,
         "day_high": 29.85,
         "day_low": 29.82,
-        "volume": 314821
+        "volume": 321318
       },
       {
         "symbol": "TLT",
         "label": "20Y Treasuries",
         "proxy_for": "Long bonds \u2014 inverse to long yields",
-        "last": 81.03,
+        "last": 80.97,
         "prev_close": 81.27,
-        "change_pct": -0.3,
+        "change_pct": -0.37,
         "day_high": 81.41,
-        "day_low": 80.99,
-        "volume": 5833928
+        "day_low": 80.95,
+        "volume": 6228764
       }
     ],
     "asia": [
@@ -490,45 +490,45 @@
         "symbol": "EWJ",
         "label": "Japan",
         "proxy_for": "Nikkei / TOPIX",
-        "last": 89.92,
+        "last": 89.85,
         "prev_close": 89.07,
-        "change_pct": 0.95,
+        "change_pct": 0.88,
         "day_high": 90.04,
         "day_low": 89.75,
-        "volume": 703221
+        "volume": 773066
       },
       {
         "symbol": "FXI",
         "label": "China large-cap",
         "proxy_for": "HSI / CSI300",
-        "last": 31.9,
+        "last": 31.89,
         "prev_close": 31.99,
-        "change_pct": -0.28,
+        "change_pct": -0.31,
         "day_high": 31.99,
         "day_low": 31.75,
-        "volume": 4351559
+        "volume": 4586855
       },
       {
         "symbol": "EWY",
         "label": "South Korea",
         "proxy_for": "KOSPI",
-        "last": 143.51,
+        "last": 143.55,
         "prev_close": 135.86,
-        "change_pct": 5.63,
+        "change_pct": 5.66,
         "day_high": 144.05,
         "day_low": 142.2,
-        "volume": 4562011
+        "volume": 4730495
       },
       {
         "symbol": "EWT",
         "label": "Taiwan",
         "proxy_for": "TAIEX",
-        "last": 90.86,
+        "last": 90.85,
         "prev_close": 86.69,
-        "change_pct": 4.81,
+        "change_pct": 4.8,
         "day_high": 91.24,
         "day_low": 90.49,
-        "volume": 2449455
+        "volume": 2531649
       }
     ],
     "europe": [
@@ -541,40 +541,40 @@
         "change_pct": -0.79,
         "day_high": 40.33,
         "day_low": 40.17,
-        "volume": 92179
+        "volume": 102811
       },
       {
         "symbol": "EWU",
         "label": "UK",
         "proxy_for": "FTSE 100",
-        "last": 46.61,
+        "last": 46.6,
         "prev_close": 46.84,
-        "change_pct": -0.49,
+        "change_pct": -0.51,
         "day_high": 46.64,
         "day_low": 46.53,
-        "volume": 52755
+        "volume": 57953
       },
       {
         "symbol": "EWQ",
         "label": "France",
         "proxy_for": "CAC 40",
-        "last": 42.13,
+        "last": 42.12,
         "prev_close": 42.37,
-        "change_pct": -0.57,
+        "change_pct": -0.59,
         "day_high": 42.32,
         "day_low": 42.11,
-        "volume": 45151
+        "volume": 47628
       },
       {
         "symbol": "VGK",
         "label": "Europe broad",
         "proxy_for": "STOXX 600 broad",
-        "last": 85.42,
+        "last": 85.38,
         "prev_close": 85.91,
-        "change_pct": -0.57,
+        "change_pct": -0.62,
         "day_high": 85.54,
         "day_low": 85.33,
-        "volume": 209810
+        "volume": 218816
       }
     ],
     "sectors_extra": [
@@ -582,56 +582,56 @@
         "symbol": "XLE",
         "label": "Energy",
         "proxy_for": "Sector",
-        "last": 62.41,
+        "last": 62.32,
         "prev_close": 61.67,
-        "change_pct": 1.2,
+        "change_pct": 1.05,
         "day_high": 62.68,
         "day_low": 62.21,
-        "volume": 5852857
+        "volume": 6079393
       },
       {
         "symbol": "XLF",
         "label": "Financials",
         "proxy_for": "Sector",
-        "last": 57.05,
+        "last": 56.96,
         "prev_close": 57.16,
-        "change_pct": -0.19,
+        "change_pct": -0.35,
         "day_high": 57.31,
-        "day_low": 57.01,
-        "volume": 5062730
+        "day_low": 56.96,
+        "volume": 5277700
       },
       {
         "symbol": "XLI",
         "label": "Industrials",
         "proxy_for": "Sector",
-        "last": 166.29,
+        "last": 166.19,
         "prev_close": 165.56,
-        "change_pct": 0.44,
+        "change_pct": 0.38,
         "day_high": 167.02,
         "day_low": 166.05,
-        "volume": 1462451
+        "volume": 1530153
       },
       {
         "symbol": "SMH",
         "label": "Semis",
         "proxy_for": "PHLX SOX proxy",
-        "last": 446.93,
+        "last": 446.94,
         "prev_close": 440.06,
         "change_pct": 1.56,
         "day_high": 450.87,
         "day_low": 444.45,
-        "volume": 2241746
+        "volume": 2374619
       },
       {
         "symbol": "XLK",
         "label": "Technology",
         "proxy_for": "Sector",
-        "last": 161.62,
+        "last": 161.64,
         "prev_close": 160.15,
-        "change_pct": 0.92,
+        "change_pct": 0.93,
         "day_high": 162.56,
         "day_low": 160.95,
-        "volume": 2543008
+        "volume": 2647366
       }
     ]
   },
@@ -639,17 +639,24 @@
     "fetch_status": "ok",
     "halts_today": [
       {
+        "ticker": "RETO",
+        "halt_reason": "",
+        "title": "RETO",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time11/30/2026                    10:19:30.116RETOReTo Eco-Solutions Cl A Shs NASDAQLUDP11/30/2026                    10:19:30                      10:24:30",
+        "published": "Mon, 30 Nov 2026 05:00:00 GMT"
+      },
+      {
         "ticker": "IPXG",
         "halt_reason": "",
         "title": "IPXG",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time11/30/2026                    10:17:28.253IPXGInflection Point Acq Cl A OSNASDAQLUDP11/30/2026                    10:17:28",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time11/30/2026                    10:17:28.253IPXGInflection Point Acq Cl A OSNASDAQLUDP11/30/2026                    10:17:28                      10:22:28",
         "published": "Mon, 30 Nov 2026 05:00:00 GMT"
       },
       {
         "ticker": "RIBBU",
         "halt_reason": "",
         "title": "RIBBU",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time11/30/2026                    10:16:58.880RIBBURibbon Acq Corp UtNASDAQLUDP11/30/2026                    10:16:58",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time11/30/2026                    10:16:58.880RIBBURibbon Acq Corp UtNASDAQLUDP11/30/2026                    10:16:58                      10:21:58",
         "published": "Mon, 30 Nov 2026 05:00:00 GMT"
       },
       {
