@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-07T00:55:00.220496+00:00",
-    "session_phase": "afterhours"
+    "generated_at": "2026-12-07T09:00:00.235526+00:00",
+    "session_phase": "premarket"
   },
   "scanner": {
     "pi_candidates": [
@@ -2228,7 +2228,7 @@
       }
     ],
     "scanner_file": "scan_20261204_213001.json",
-    "scanner_age_seconds": 185099,
+    "scanner_age_seconds": 214199,
     "market_context": {
       "SPY": {
         "price": 727.6,
@@ -2330,8 +2330,54 @@
   },
   "calendar": {
     "earnings_yesterday_ah": [],
-    "earnings_today_bmo": [],
-    "earnings_today_ah": [],
+    "earnings_today_bmo": [
+      {
+        "symbol": "MOMO",
+        "date": "2026-12-07",
+        "hour": "bmo",
+        "eps_estimate": 1.3668,
+        "eps_actual": null,
+        "rev_estimate": 2488232543,
+        "rev_actual": null,
+        "year": 2026,
+        "quarter": 3
+      }
+    ],
+    "earnings_today_ah": [
+      {
+        "symbol": "ARQQ",
+        "date": "2026-12-07",
+        "hour": "amc",
+        "eps_estimate": null,
+        "eps_actual": null,
+        "rev_estimate": null,
+        "rev_actual": null,
+        "year": 2026,
+        "quarter": 4
+      },
+      {
+        "symbol": "ODC",
+        "date": "2026-12-07",
+        "hour": "amc",
+        "eps_estimate": null,
+        "eps_actual": null,
+        "rev_estimate": null,
+        "rev_actual": null,
+        "year": 2027,
+        "quarter": 1
+      },
+      {
+        "symbol": "TOL",
+        "date": "2026-12-07",
+        "hour": "amc",
+        "eps_estimate": 4.9526,
+        "eps_actual": null,
+        "rev_estimate": 3550402904,
+        "rev_actual": null,
+        "year": 2026,
+        "quarter": 4
+      }
+    ],
     "econ_data_today": null,
     "fetch_status": {
       "earnings": "ok",
@@ -2609,6 +2655,41 @@
   "halts": {
     "fetch_status": "ok",
     "halts_today": [
+      {
+        "ticker": "ABTS",
+        "halt_reason": "",
+        "title": "ABTS",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/06/2026                    20:55:00.006ABTSAbits Group Inc Ord ShsNASDAQM1",
+        "published": "Sun, 06 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "SITM",
+        "halt_reason": "",
+        "title": "SITM",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/06/2026                    20:55:00.080SITMSiTime Corporation Cmn StkNASDAQM1",
+        "published": "Sun, 06 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "FRSX",
+        "halt_reason": "",
+        "title": "FRSX",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/06/2026                    20:55:00.133FRSXForesight Autonomous HoldingsNASDAQM1",
+        "published": "Sun, 06 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "TSGB",
+        "halt_reason": "",
+        "title": "TSGB",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/06/2026                    20:55:00.100TSGBTreasure Global Inc CmnNASDAQM1",
+        "published": "Sun, 06 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "LABT",
+        "halt_reason": "",
+        "title": "LABT",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/06/2026                    20:55:00.203LABTLakewood-Amedex Biothera Com SNASDAQM1",
+        "published": "Sun, 06 Dec 2026 05:00:00 GMT"
+      },
       {
         "ticker": "OPTT",
         "halt_reason": "",
