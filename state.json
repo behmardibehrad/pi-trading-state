@@ -1,14 +1,33 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-08T13:30:00.258646+00:00",
+    "generated_at": "2026-12-08T13:35:00.226633+00:00",
     "session_phase": "premarket"
   },
   "scanner": {
     "pi_candidates": [],
-    "scanner_file": "scan_20261208_123001.json",
-    "scanner_age_seconds": 3599,
-    "market_context": {},
+    "scanner_file": "scan_20261208_133001.json",
+    "scanner_age_seconds": 299,
+    "market_context": {
+      "SPY": {
+        "price": 723.61,
+        "change_pct": 0.35,
+        "day_high": 723.61,
+        "day_low": 723.61
+      },
+      "IWM": {
+        "price": 271.92,
+        "change_pct": 0.17,
+        "day_high": 271.92,
+        "day_low": 271.92
+      },
+      "DIA": {
+        "price": 505.14,
+        "change_pct": 0.14,
+        "day_high": 505.14,
+        "day_low": 505.14
+      }
+    },
     "filters": {
       "min_change_pct": 1.5,
       "min_volume_ratio": 2.0,
@@ -80,9 +99,9 @@
         "date": "2026-12-08",
         "hour": "bmo",
         "eps_estimate": 1.3267,
-        "eps_actual": null,
+        "eps_actual": 1.29,
         "rev_estimate": 1457929950,
-        "rev_actual": null,
+        "rev_actual": 1444670000,
         "year": 2027,
         "quarter": 3
       },
@@ -201,9 +220,9 @@
         "date": "2026-12-08",
         "hour": "bmo",
         "eps_estimate": 0.1938,
-        "eps_actual": null,
+        "eps_actual": 0.21,
         "rev_estimate": 114036000,
-        "rev_actual": null,
+        "rev_actual": 111780000,
         "year": 2027,
         "quarter": 3
       }
@@ -344,9 +363,9 @@
         "symbol": "SPY",
         "label": "S&P 500",
         "proxy_for": "ES futures / SPX",
-        "last": 721.1,
+        "last": 723.59,
         "prev_close": 728.16,
-        "change_pct": -0.97,
+        "change_pct": -0.63,
         "day_high": 725.62,
         "day_low": 718.94,
         "volume": 933619
@@ -401,9 +420,9 @@
         "symbol": "UNG",
         "label": "Natural gas",
         "proxy_for": "NG futures",
-        "last": 9.99,
+        "last": 10.18,
         "prev_close": 10.0,
-        "change_pct": -0.1,
+        "change_pct": 1.8,
         "day_high": 9.89,
         "day_low": 9.74,
         "volume": 984002
