@@ -1,14 +1,39 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-10T13:30:00.257289+00:00",
+    "generated_at": "2026-12-10T13:35:00.229285+00:00",
     "session_phase": "premarket"
   },
   "scanner": {
     "pi_candidates": [],
-    "scanner_file": "scan_20261210_123001.json",
-    "scanner_age_seconds": 3599,
-    "market_context": {},
+    "scanner_file": "scan_20261210_133001.json",
+    "scanner_age_seconds": 299,
+    "market_context": {
+      "SPY": {
+        "price": 721.43,
+        "change_pct": -0.44,
+        "day_high": 721.43,
+        "day_low": 721.43
+      },
+      "QQQ": {
+        "price": 649.17,
+        "change_pct": -0.68,
+        "day_high": 649.17,
+        "day_low": 649.17
+      },
+      "IWM": {
+        "price": 271.35,
+        "change_pct": -0.41,
+        "day_high": 271.35,
+        "day_low": 271.35
+      },
+      "XLF": {
+        "price": 56.0,
+        "change_pct": -0.37,
+        "day_high": 56.0,
+        "day_low": 56.0
+      }
+    },
     "filters": {
       "min_change_pct": 1.5,
       "min_volume_ratio": 2.0,
@@ -234,9 +259,9 @@
         "date": "2026-12-10",
         "hour": "bmo",
         "eps_estimate": null,
-        "eps_actual": null,
+        "eps_actual": -0.38,
         "rev_estimate": null,
-        "rev_actual": null,
+        "rev_actual": 94100000,
         "year": 2027,
         "quarter": 3
       },
@@ -256,9 +281,9 @@
         "date": "2026-12-10",
         "hour": "bmo",
         "eps_estimate": -0.202,
-        "eps_actual": null,
+        "eps_actual": -0.05,
         "rev_estimate": 57689180,
-        "rev_actual": null,
+        "rev_actual": 65540000,
         "year": 2027,
         "quarter": 3
       }
@@ -344,9 +369,9 @@
         "symbol": "SPY",
         "label": "S&P 500",
         "proxy_for": "ES futures / SPX",
-        "last": 721.43,
+        "last": 718.73,
         "prev_close": 724.57,
-        "change_pct": -0.43,
+        "change_pct": -0.81,
         "day_high": 727.57,
         "day_low": 714.57,
         "volume": 902110
@@ -377,9 +402,9 @@
         "symbol": "IWM",
         "label": "Russell 2000",
         "proxy_for": "RTY futures / RUT",
-        "last": 271.35,
+        "last": 269.84,
         "prev_close": 270.48,
-        "change_pct": 0.32,
+        "change_pct": -0.24,
         "day_high": 273.3,
         "day_low": 268.43,
         "volume": 1001885
@@ -447,9 +472,9 @@
         "symbol": "TLT",
         "label": "20Y Treasuries",
         "proxy_for": "Long bonds \u2014 inverse to long yields",
-        "last": 81.02,
+        "last": 81.09,
         "prev_close": 80.38,
-        "change_pct": 0.8,
+        "change_pct": 0.88,
         "day_high": 81.44,
         "day_low": 80.66,
         "volume": 1762644
