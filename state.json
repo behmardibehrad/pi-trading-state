@@ -1,13 +1,13 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-14T00:55:00.227132+00:00",
-    "session_phase": "afterhours"
+    "generated_at": "2026-12-14T09:00:00.235797+00:00",
+    "session_phase": "premarket"
   },
   "scanner": {
     "pi_candidates": [],
     "scanner_file": "scan_20261211_213001.json",
-    "scanner_age_seconds": 185099,
+    "scanner_age_seconds": 214199,
     "market_context": {
       "SPY": {
         "price": 705.85,
@@ -109,8 +109,43 @@
   },
   "calendar": {
     "earnings_yesterday_ah": [],
-    "earnings_today_bmo": [],
-    "earnings_today_ah": [],
+    "earnings_today_bmo": [
+      {
+        "symbol": "ZDGE",
+        "date": "2026-12-14",
+        "hour": "bmo",
+        "eps_estimate": 0.0204,
+        "eps_actual": null,
+        "rev_estimate": 7833600,
+        "rev_actual": null,
+        "year": 2027,
+        "quarter": 1
+      }
+    ],
+    "earnings_today_ah": [
+      {
+        "symbol": "KMTS",
+        "date": "2026-12-14",
+        "hour": "amc",
+        "eps_estimate": -0.6164,
+        "eps_actual": null,
+        "rev_estimate": 32729984,
+        "rev_actual": null,
+        "year": 2027,
+        "quarter": 2
+      },
+      {
+        "symbol": "ORCL",
+        "date": "2026-12-14",
+        "hour": "amc",
+        "eps_estimate": 1.9322,
+        "eps_actual": null,
+        "rev_estimate": 21741804991,
+        "rev_actual": null,
+        "year": 2027,
+        "quarter": 2
+      }
+    ],
     "econ_data_today": null,
     "fetch_status": {
       "earnings": "ok",
@@ -388,6 +423,55 @@
   "halts": {
     "fetch_status": "ok",
     "halts_today": [
+      {
+        "ticker": "ZCMD",
+        "halt_reason": "",
+        "title": "ZCMD",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/13/2026                    20:56:00.163ZCMDZhongchao Cl A Ordinary ShsNASDAQM1",
+        "published": "Sun, 13 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "FMND",
+        "halt_reason": "",
+        "title": "FMND",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/13/2026                    20:56:00.206FMNDNASDAQM1",
+        "published": "Sun, 13 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "CENN",
+        "halt_reason": "",
+        "title": "CENN",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/13/2026                    20:56:00.076CENNCenntro Inc. CSNASDAQM1",
+        "published": "Sun, 13 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "GMHS",
+        "halt_reason": "",
+        "title": "GMHS",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/13/2026                    20:56:00.206GMHSGamehaus Holdings Inc. Cl A OSNASDAQM1",
+        "published": "Sun, 13 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "AVRX",
+        "halt_reason": "",
+        "title": "AVRX",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/13/2026                    20:56:00.060AVRXNASDAQM1",
+        "published": "Sun, 13 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "PCSA",
+        "halt_reason": "",
+        "title": "PCSA",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/13/2026                    20:56:00.053PCSAProcessa Pharmaceuticals, Inc.NASDAQM1",
+        "published": "Sun, 13 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "DGNX",
+        "halt_reason": "",
+        "title": "DGNX",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/13/2026                    20:56:00.163DGNXDiginex Ltd Ordinary SharesNASDAQM1",
+        "published": "Sun, 13 Dec 2026 05:00:00 GMT"
+      },
       {
         "ticker": "OPTT",
         "halt_reason": "",
