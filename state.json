@@ -1,14 +1,27 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-15T13:30:00.258404+00:00",
+    "generated_at": "2026-12-15T13:35:00.234381+00:00",
     "session_phase": "premarket"
   },
   "scanner": {
     "pi_candidates": [],
-    "scanner_file": "scan_20261215_123001.json",
-    "scanner_age_seconds": 3599,
-    "market_context": {},
+    "scanner_file": "scan_20261215_133001.json",
+    "scanner_age_seconds": 299,
+    "market_context": {
+      "QQQ": {
+        "price": 638.66,
+        "change_pct": 1.09,
+        "day_high": 638.66,
+        "day_low": 638.66
+      },
+      "XLE": {
+        "price": 58.02,
+        "change_pct": -0.45,
+        "day_high": 58.02,
+        "day_low": 58.02
+      }
+    },
     "filters": {
       "min_change_pct": 1.5,
       "min_volume_ratio": 2.0,
@@ -123,9 +136,9 @@
         "symbol": "QQQ",
         "label": "Nasdaq 100",
         "proxy_for": "NQ futures / NDX",
-        "last": 634.73,
+        "last": 638.92,
         "prev_close": 640.19,
-        "change_pct": -0.85,
+        "change_pct": -0.2,
         "day_high": 650.0,
         "day_low": 631.77,
         "volume": 499779
@@ -215,9 +228,9 @@
         "symbol": "TLT",
         "label": "20Y Treasuries",
         "proxy_for": "Long bonds \u2014 inverse to long yields",
-        "last": 82.06,
+        "last": 82.04,
         "prev_close": 81.77,
-        "change_pct": 0.35,
+        "change_pct": 0.33,
         "day_high": 82.41,
         "day_low": 81.76,
         "volume": 1983743
@@ -320,9 +333,9 @@
         "symbol": "XLE",
         "label": "Energy",
         "proxy_for": "Sector",
-        "last": 58.28,
+        "last": 57.9,
         "prev_close": 58.82,
-        "change_pct": -0.92,
+        "change_pct": -1.56,
         "day_high": 59.26,
         "day_low": 58.2,
         "volume": 2280660
