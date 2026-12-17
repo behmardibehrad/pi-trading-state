@@ -1,13 +1,13 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-17T15:25:00.232610+00:00",
+    "generated_at": "2026-12-17T15:30:00.245336+00:00",
     "session_phase": "rth"
   },
   "scanner": {
     "pi_candidates": [],
     "scanner_file": "scan_20261217_150001.json",
-    "scanner_age_seconds": 1499,
+    "scanner_age_seconds": 1799,
     "market_context": {
       "SPY": {
         "price": 710.77,
@@ -270,45 +270,45 @@
         "symbol": "SPY",
         "label": "S&P 500",
         "proxy_for": "ES futures / SPX",
-        "last": 711.59,
+        "last": 711.88,
         "prev_close": 696.11,
-        "change_pct": 2.22,
+        "change_pct": 2.27,
         "day_high": 712.84,
         "day_low": 704.89,
-        "volume": 304786
+        "volume": 349228
       },
       {
         "symbol": "QQQ",
         "label": "Nasdaq 100",
         "proxy_for": "NQ futures / NDX",
-        "last": 658.57,
+        "last": 658.66,
         "prev_close": 639.02,
-        "change_pct": 3.06,
+        "change_pct": 3.07,
         "day_high": 660.0,
         "day_low": 650.25,
-        "volume": 171937
+        "volume": 190422
       },
       {
         "symbol": "DIA",
         "label": "Dow Jones",
         "proxy_for": "YM futures / DJIA",
-        "last": 485.75,
+        "last": 486.43,
         "prev_close": 479.62,
-        "change_pct": 1.28,
-        "day_high": 486.25,
+        "change_pct": 1.42,
+        "day_high": 486.43,
         "day_low": 481.96,
-        "volume": 9705
+        "volume": 10579
       },
       {
         "symbol": "IWM",
         "label": "Russell 2000",
         "proxy_for": "RTY futures / RUT",
-        "last": 262.72,
+        "last": 263.01,
         "prev_close": 258.47,
-        "change_pct": 1.64,
+        "change_pct": 1.76,
         "day_high": 263.45,
         "day_low": 260.29,
-        "volume": 474505
+        "volume": 495822
       }
     ],
     "commodities": [
@@ -316,34 +316,34 @@
         "symbol": "USO",
         "label": "Oil (WTI proxy)",
         "proxy_for": "WTI crude",
-        "last": 135.49,
+        "last": 135.63,
         "prev_close": 132.39,
-        "change_pct": 2.34,
+        "change_pct": 2.45,
         "day_high": 136.09,
         "day_low": 135.37,
-        "volume": 25063
+        "volume": 25443
       },
       {
         "symbol": "UNG",
         "label": "Natural gas",
         "proxy_for": "NG futures",
-        "last": 10.24,
+        "last": 10.33,
         "prev_close": 10.96,
-        "change_pct": -6.57,
+        "change_pct": -5.75,
         "day_high": 10.32,
         "day_low": 10.2,
-        "volume": 174533
+        "volume": 187017
       },
       {
         "symbol": "GLD",
         "label": "Gold",
         "proxy_for": "Gold futures",
-        "last": 335.83,
+        "last": 336.24,
         "prev_close": 335.1,
-        "change_pct": 0.22,
+        "change_pct": 0.34,
         "day_high": 336.7,
         "day_low": 335.32,
-        "volume": 42743
+        "volume": 43798
       }
     ],
     "vol_and_dollar": [
@@ -351,12 +351,12 @@
         "symbol": "VIXY",
         "label": "VIX (proxy)",
         "proxy_for": "^VIX (imperfect \u2014 VIX ETF has decay)",
-        "last": 20.21,
+        "last": 20.16,
         "prev_close": 21.48,
-        "change_pct": -5.91,
+        "change_pct": -6.15,
         "day_high": 20.8,
-        "day_low": 20.17,
-        "volume": 33470
+        "day_low": 20.16,
+        "volume": 34290
       },
       {
         "symbol": "UUP",
@@ -367,18 +367,18 @@
         "change_pct": -0.23,
         "day_high": 30.46,
         "day_low": 30.42,
-        "volume": 18564
+        "volume": 22022
       },
       {
         "symbol": "TLT",
         "label": "20Y Treasuries",
         "proxy_for": "Long bonds \u2014 inverse to long yields",
-        "last": 80.88,
+        "last": 80.86,
         "prev_close": 81.64,
-        "change_pct": -0.93,
+        "change_pct": -0.96,
         "day_high": 80.97,
         "day_low": 80.67,
-        "volume": 685246
+        "volume": 687663
       }
     ],
     "asia": [
@@ -386,45 +386,45 @@
         "symbol": "EWJ",
         "label": "Japan",
         "proxy_for": "Nikkei / TOPIX",
-        "last": 87.53,
+        "last": 87.6,
         "prev_close": 85.43,
-        "change_pct": 2.46,
+        "change_pct": 2.54,
         "day_high": 87.65,
         "day_low": 87.13,
-        "volume": 38124
+        "volume": 47354
       },
       {
         "symbol": "FXI",
         "label": "China large-cap",
         "proxy_for": "HSI / CSI300",
-        "last": 30.45,
+        "last": 30.48,
         "prev_close": 30.23,
-        "change_pct": 0.73,
+        "change_pct": 0.83,
         "day_high": 30.5,
         "day_low": 30.38,
-        "volume": 462923
+        "volume": 468562
       },
       {
         "symbol": "EWY",
         "label": "South Korea",
         "proxy_for": "KOSPI",
-        "last": 125.46,
+        "last": 125.64,
         "prev_close": 123.51,
-        "change_pct": 1.58,
+        "change_pct": 1.72,
         "day_high": 125.95,
         "day_low": 123.75,
-        "volume": 77808
+        "volume": 84817
       },
       {
         "symbol": "EWT",
         "label": "Taiwan",
         "proxy_for": "TAIEX",
-        "last": 79.16,
+        "last": 79.17,
         "prev_close": 75.36,
-        "change_pct": 5.04,
+        "change_pct": 5.06,
         "day_high": 79.35,
         "day_low": 77.79,
-        "volume": 175877
+        "volume": 183160
       }
     ],
     "europe": [
@@ -437,18 +437,18 @@
         "change_pct": 0.75,
         "day_high": 39.01,
         "day_low": 38.8,
-        "volume": 10654
+        "volume": 12385
       },
       {
         "symbol": "EWU",
         "label": "UK",
         "proxy_for": "FTSE 100",
-        "last": 44.35,
+        "last": 44.41,
         "prev_close": 44.22,
-        "change_pct": 0.29,
-        "day_high": 44.39,
+        "change_pct": 0.43,
+        "day_high": 44.41,
         "day_low": 44.2,
-        "volume": 8443
+        "volume": 9651
       },
       {
         "symbol": "EWQ",
@@ -459,18 +459,18 @@
         "change_pct": 0.44,
         "day_high": 40.77,
         "day_low": 40.62,
-        "volume": 1912
+        "volume": 2194
       },
       {
         "symbol": "VGK",
         "label": "Europe broad",
         "proxy_for": "STOXX 600 broad",
-        "last": 82.75,
+        "last": 82.8,
         "prev_close": 82.22,
-        "change_pct": 0.64,
+        "change_pct": 0.71,
         "day_high": 82.83,
         "day_low": 82.4,
-        "volume": 12088
+        "volume": 12792
       }
     ],
     "sectors_extra": [
@@ -478,45 +478,45 @@
         "symbol": "XLE",
         "label": "Energy",
         "proxy_for": "Sector",
-        "last": 58.34,
+        "last": 58.48,
         "prev_close": 57.2,
-        "change_pct": 1.99,
-        "day_high": 58.42,
+        "change_pct": 2.24,
+        "day_high": 58.48,
         "day_low": 57.71,
-        "volume": 829177
+        "volume": 844150
       },
       {
         "symbol": "XLF",
         "label": "Financials",
         "proxy_for": "Sector",
-        "last": 53.77,
+        "last": 53.86,
         "prev_close": 53.15,
-        "change_pct": 1.17,
-        "day_high": 53.85,
+        "change_pct": 1.34,
+        "day_high": 53.86,
         "day_low": 53.35,
-        "volume": 536843
+        "volume": 576268
       },
       {
         "symbol": "XLI",
         "label": "Industrials",
         "proxy_for": "Sector",
-        "last": 162.92,
+        "last": 163.16,
         "prev_close": 160.11,
-        "change_pct": 1.76,
+        "change_pct": 1.9,
         "day_high": 163.38,
         "day_low": 161.2,
-        "volume": 178163
+        "volume": 189539
       },
       {
         "symbol": "SMH",
         "label": "Semis",
         "proxy_for": "PHLX SOX proxy",
-        "last": 457.03,
+        "last": 457.64,
         "prev_close": 431.87,
-        "change_pct": 5.83,
+        "change_pct": 5.97,
         "day_high": 459.18,
         "day_low": 448.17,
-        "volume": 159158
+        "volume": 168362
       },
       {
         "symbol": "XLK",
@@ -527,13 +527,27 @@
         "change_pct": 3.86,
         "day_high": 162.96,
         "day_low": 160.55,
-        "volume": 141258
+        "volume": 147859
       }
     ]
   },
   "halts": {
     "fetch_status": "ok",
     "halts_today": [
+      {
+        "ticker": "DFNS",
+        "halt_reason": "",
+        "title": "DFNS",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/17/2026                    10:28:29.336DFNST3 Defense Inc. CmnNASDAQLUDP12/17/2026                    10:28:29",
+        "published": "Thu, 17 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "TSGB",
+        "halt_reason": "",
+        "title": "TSGB",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/17/2026                    10:26:16.130TSGBTreasure Global Inc CmnNASDAQLUDP12/17/2026                    10:26:16",
+        "published": "Thu, 17 Dec 2026 05:00:00 GMT"
+      },
       {
         "ticker": "DPU",
         "halt_reason": "",
