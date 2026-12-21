@@ -1,13 +1,13 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-21T00:55:00.223615+00:00",
-    "session_phase": "afterhours"
+    "generated_at": "2026-12-21T09:00:00.223518+00:00",
+    "session_phase": "premarket"
   },
   "scanner": {
     "pi_candidates": [],
     "scanner_file": "scan_20261218_213001.json",
-    "scanner_age_seconds": 185099,
+    "scanner_age_seconds": 214199,
     "market_context": {
       "SPY": {
         "price": 727.13,
@@ -110,7 +110,30 @@
   "calendar": {
     "earnings_yesterday_ah": [],
     "earnings_today_bmo": [],
-    "earnings_today_ah": [],
+    "earnings_today_ah": [
+      {
+        "symbol": "BNBX",
+        "date": "2026-12-21",
+        "hour": "amc",
+        "eps_estimate": null,
+        "eps_actual": null,
+        "rev_estimate": null,
+        "rev_actual": null,
+        "year": 2026,
+        "quarter": 4
+      },
+      {
+        "symbol": "CTXR",
+        "date": "2026-12-21",
+        "hour": "amc",
+        "eps_estimate": -0.4182,
+        "eps_actual": null,
+        "rev_estimate": 3003900,
+        "rev_actual": null,
+        "year": 2026,
+        "quarter": 4
+      }
+    ],
     "econ_data_today": null,
     "fetch_status": {
       "earnings": "ok",
@@ -389,17 +412,122 @@
     "fetch_status": "ok",
     "halts_today": [
       {
-        "ticker": "NCTY",
+        "ticker": "PWCM",
         "halt_reason": "",
-        "title": "NCTY",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/18/2026                    10:12:04.560NCTYThe9 Ltd ADS NASDAQT12",
-        "published": "Fri, 18 Dec 2026 05:00:00 GMT"
+        "title": "PWCM",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.063PWCMPowerCompute Inc CmnNASDAQM1",
+        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "RETO",
+        "halt_reason": "",
+        "title": "RETO",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.076RETOReTo Eco-Solutions Cl A Shs NASDAQM1",
+        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "CDT",
+        "halt_reason": "",
+        "title": "CDT",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.073CDTCDT Equity Inc. Common StockNASDAQM1",
+        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "BTTC",
+        "halt_reason": "",
+        "title": "BTTC",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.070BTTCBlack Titan Corp OrdNASDAQM1",
+        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "APVO",
+        "halt_reason": "",
+        "title": "APVO",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.050APVOAptevo Therapeutics NASDAQM1",
+        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "SXTC",
+        "halt_reason": "",
+        "title": "SXTC",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.103SXTCChina SXT Pharma Class A OrdsNASDAQM1",
+        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "BMGL",
+        "halt_reason": "",
+        "title": "BMGL",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.066BMGLBasel Medical Group Ltd Ord ShNASDAQM1",
+        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "OLB",
+        "halt_reason": "",
+        "title": "OLB",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.036OLBThe OLB Group, Inc. Common StkNASDAQM1",
+        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "QNME",
+        "halt_reason": "",
+        "title": "QNME",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.066QNMEQuanome Technologies, Inc. CmnNASDAQM1",
+        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "VGAS",
+        "halt_reason": "",
+        "title": "VGAS",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.120VGASVerde Clean Fuels, Inc.NASDAQM1",
+        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "BOLD",
+        "halt_reason": "",
+        "title": "BOLD",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.066BOLDBoundless Bio, Inc.NASDAQM1",
+        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "IZM",
+        "halt_reason": "",
+        "title": "IZM",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.123IZMICZOOM Group Inc.NASDAQM1",
+        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "TRNR",
+        "halt_reason": "",
+        "title": "TRNR",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.113TRNRInteractive Strength Inc. CmNASDAQM1",
+        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "MTEK",
+        "halt_reason": "",
+        "title": "MTEK",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.133MTEKMaris-Tech Ltd. Ord ShNASDAQM1",
+        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "MTEKW",
+        "halt_reason": "",
+        "title": "MTEKW",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.133MTEKWMaris-Tech Ltd. WarrantsNASDAQM1",
+        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
       },
       {
         "ticker": "TANH",
         "halt_reason": "",
         "title": "TANH",
         "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/18/2026                    10:12:04.443TANHTantech Hldgs Cmn A SharesNASDAQT12",
+        "published": "Fri, 18 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "NCTY",
+        "halt_reason": "",
+        "title": "NCTY",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/18/2026                    10:12:04.560NCTYThe9 Ltd ADS NASDAQT12",
         "published": "Fri, 18 Dec 2026 05:00:00 GMT"
       },
       {
@@ -413,7 +541,7 @@
         "ticker": "MKTX",
         "halt_reason": "",
         "title": "MKTX",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/17/2026                    19:50:00.000MKTXMarketAxess Holdings IncNASDAQT12",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/17/2026                    19:50:00.000MKTXMarketAxess Holdings IncNASDAQD12/21/2026                    00:00:01                      00:00:01",
         "published": "Thu, 17 Dec 2026 05:00:00 GMT"
       },
       {
