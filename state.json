@@ -1,13 +1,13 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-22T00:55:00.234587+00:00",
-    "session_phase": "afterhours"
+    "generated_at": "2026-12-22T09:00:00.235777+00:00",
+    "session_phase": "premarket"
   },
   "scanner": {
     "pi_candidates": [],
     "scanner_file": "scan_20261221_213001.json",
-    "scanner_age_seconds": 12299,
+    "scanner_age_seconds": 41399,
     "market_context": {
       "SPY": {
         "price": 731.93,
@@ -108,21 +108,7 @@
     "universe_size": 1437
   },
   "calendar": {
-    "earnings_yesterday_ah": [],
-    "earnings_today_bmo": [
-      {
-        "symbol": "EBF",
-        "date": "2026-12-21",
-        "hour": "bmo",
-        "eps_estimate": 0.404,
-        "eps_actual": 0.39,
-        "rev_estimate": 101909000,
-        "rev_actual": 100018000,
-        "year": 2027,
-        "quarter": 3
-      }
-    ],
-    "earnings_today_ah": [
+    "earnings_yesterday_ah": [
       {
         "symbol": "AVXL",
         "date": "2026-12-21",
@@ -179,6 +165,8 @@
         "quarter": 3
       }
     ],
+    "earnings_today_bmo": [],
+    "earnings_today_ah": [],
     "econ_data_today": null,
     "fetch_status": {
       "earnings": "ok",
@@ -457,571 +445,39 @@
     "fetch_status": "ok",
     "halts_today": [
       {
-        "ticker": "MGNX",
+        "ticker": "ZBAO",
         "halt_reason": "",
-        "title": "MGNX",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    16:10:00.000MGNXMacroGenics, Inc. Cmn StkNASDAQT312/21/2026                    16:40:00                      16:45:00",
+        "title": "ZBAO",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    20:56:00.053ZBAOZhibao Tech Inc Ord ANASDAQM1",
         "published": "Mon, 21 Dec 2026 05:00:00 GMT"
       },
       {
-        "ticker": "MEGL",
+        "ticker": "FRGT",
         "halt_reason": "",
-        "title": "MEGL",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    14:44:35.676MEGLMagic Emp Glb Ltd Ord ANASDAQLUDP12/21/2026                    14:44:35                      14:54:35",
+        "title": "FRGT",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    20:56:00.050FRGTFreight Tech Inc. Ord ShsNASDAQM1",
         "published": "Mon, 21 Dec 2026 05:00:00 GMT"
       },
       {
-        "ticker": "DGNX",
+        "ticker": "ENGY",
         "halt_reason": "",
-        "title": "DGNX",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    14:42:27.313DGNXDiginex Ltd Ordinary SharesNASDAQLUDP12/21/2026                    14:42:27                      14:47:27",
+        "title": "ENGY",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    20:56:00.043ENGYExpion Energy, Inc. CMN STKNASDAQM1",
         "published": "Mon, 21 Dec 2026 05:00:00 GMT"
       },
       {
-        "ticker": "DGNX",
+        "ticker": "AATD",
         "halt_reason": "",
-        "title": "DGNX",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    14:36:44.130DGNXDiginex Ltd Ordinary SharesNASDAQLUDP12/21/2026                    14:36:44                      14:41:44",
+        "title": "AATD",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    20:56:00.006AATDSerapha Bio, Inc. Common StockNASDAQM1",
         "published": "Mon, 21 Dec 2026 05:00:00 GMT"
       },
       {
-        "ticker": "BBCI",
+        "ticker": "IMTE",
         "halt_reason": "",
-        "title": "BBCI",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    14:29:43.640BBCIBradbury Capital Inc. Ord ShsNASDAQLUDP12/21/2026                    14:29:43                      14:34:43",
+        "title": "IMTE",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    20:56:00.063IMTEIntegrated Media Tech ORDSNASDAQM1",
         "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "SVAQU",
-        "halt_reason": "",
-        "title": "SVAQU",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    14:25:01.226SVAQUSilicon Valley Acquisition CorNASDAQLUDP12/21/2026                    14:25:01                      14:30:01",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "GSHRU",
-        "halt_reason": "",
-        "title": "GSHRU",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    14:21:49.600GSHRUGesher Acq Corp II UnitsNASDAQLUDP12/21/2026                    14:21:49                      14:26:49",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "SVAQU",
-        "halt_reason": "",
-        "title": "SVAQU",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    14:13:41.213SVAQUSilicon Valley Acquisition CorNASDAQLUDP12/21/2026                    14:13:41                      14:24:44",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "CURX",
-        "halt_reason": "",
-        "title": "CURX",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    13:59:24.523CURXCuranex Pharmaceuticals Inc CSNASDAQLUDP12/21/2026                    13:59:24                      14:09:24",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "LVLU",
-        "halt_reason": "",
-        "title": "LVLU",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    13:57:28.716LVLULulus Fash Lnge Hldgs CmnNASDAQLUDP12/21/2026                    13:57:28                      14:02:28",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "SVAQU",
-        "halt_reason": "",
-        "title": "SVAQU",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    13:52:48.666SVAQUSilicon Valley Acquisition CorNASDAQLUDP12/21/2026                    13:52:48                      14:12:49",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "BIII=",
-        "halt_reason": "",
-        "title": "BIII=",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    13:44:05.503BIII=NYSEM12/21/2026                    13:49:05                      13:49:05",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "MEGL",
-        "halt_reason": "",
-        "title": "MEGL",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    13:43:25.476MEGLMagic Emp Glb Ltd Ord ANASDAQLUDP12/21/2026                    13:43:25                      13:48:25",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "MEGL",
-        "halt_reason": "",
-        "title": "MEGL",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    13:01:00.413MEGLMagic Emp Glb Ltd Ord ANASDAQLUDP12/21/2026                    13:01:00                      13:06:00",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "GSHRU",
-        "halt_reason": "",
-        "title": "GSHRU",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    12:54:34.626GSHRUGesher Acq Corp II UnitsNASDAQLUDP12/21/2026                    12:54:34                      12:59:34",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "MEGL",
-        "halt_reason": "",
-        "title": "MEGL",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    12:36:54.033MEGLMagic Emp Glb Ltd Ord ANASDAQLUDP12/21/2026                    12:36:54                      12:41:54",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "HCACU",
-        "halt_reason": "",
-        "title": "HCACU",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    12:35:43.666HCACUHall Chadwick Acq UnitNASDAQLUDP12/21/2026                    12:35:43                      12:40:43",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "FMND",
-        "halt_reason": "",
-        "title": "FMND",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    12:25:57.506FMNDFormind Grp Ord ANASDAQLUDP12/21/2026                    12:25:57                      12:35:57",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "BVC",
-        "halt_reason": "",
-        "title": "BVC",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    12:11:13.056BVCBitVentures Limited Ordinary SNASDAQLUDP12/21/2026                    12:11:13                      12:16:13",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "DPU",
-        "halt_reason": "",
-        "title": "DPU",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    11:36:53.156DPUNexpu Ltd Class A Ordinary ShsNASDAQLUDP12/21/2026                    11:36:53                      11:41:53",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "APVO",
-        "halt_reason": "",
-        "title": "APVO",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    11:09:47.603APVOAptevo Therapeutics NASDAQLUDP12/21/2026                    11:09:47                      11:14:47",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "PLUT",
-        "halt_reason": "",
-        "title": "PLUT",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    10:57:58.990PLUTPlutus Financial Group Ltd OSNASDAQLUDP12/21/2026                    10:57:58                      11:02:58",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "CCG",
-        "halt_reason": "",
-        "title": "CCG",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    10:55:05.776CCGCheche Group Inc Class A OSNASDAQLUDP12/21/2026                    10:55:05                      11:05:05",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "LIS",
-        "halt_reason": "",
-        "title": "LIS",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    10:53:07.143LISLIS Technologies Inc. Com StkNASDAQLUDP12/21/2026                    10:53:07                      10:58:07",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "LVLU",
-        "halt_reason": "",
-        "title": "LVLU",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    10:44:31.403LVLULulus Fash Lnge Hldgs CmnNASDAQLUDP12/21/2026                    10:44:31                      10:54:32",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "BIII=",
-        "halt_reason": "",
-        "title": "BIII=",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    10:34:18.106BIII=NYSEM12/21/2026                    10:39:23                      10:39:23",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "SVAQ",
-        "halt_reason": "",
-        "title": "SVAQ",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    10:26:07.156SVAQSilicon Vlly Acq Cp Ord ANASDAQLUDP12/21/2026                    10:26:07                      10:31:07",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "BIII=",
-        "halt_reason": "",
-        "title": "BIII=",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    10:25:23.460BIII=NYSEM12/21/2026                    10:30:23                      10:30:23",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "JAGX",
-        "halt_reason": "",
-        "title": "JAGX",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    10:20:16.206JAGXJaguar Health, Inc. CmnNASDAQLUDP12/21/2026                    10:20:16                      10:25:16",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "SVAQ",
-        "halt_reason": "",
-        "title": "SVAQ",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    10:15:10.606SVAQSilicon Vlly Acq Cp Ord ANASDAQLUDP12/21/2026                    10:15:10                      10:20:10",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "BIII=",
-        "halt_reason": "",
-        "title": "BIII=",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    10:13:19.000BIII=NYSEM12/21/2026                    10:18:20                      10:18:20",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "JAGX",
-        "halt_reason": "",
-        "title": "JAGX",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    10:09:53.173JAGXJaguar Health, Inc. CmnNASDAQLUDP12/21/2026                    10:09:53                      10:19:54",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "EUDA",
-        "halt_reason": "",
-        "title": "EUDA",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    10:09:31.020EUDAEUDA Health Hldgs Cl AOrd ShsNASDAQLUDP12/21/2026                    10:09:31                      10:19:31",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "IMC",
-        "halt_reason": "",
-        "title": "IMC",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    10:03:05.996IMCIMC Rare Earths Ltd Ordinary SharesAMEXM12/21/2026                    10:08:05                      10:08:05",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "SVAQU",
-        "halt_reason": "",
-        "title": "SVAQU",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    10:00:26.653SVAQUSilicon Valley Acquisition CorNASDAQLUDP12/21/2026                    10:00:26                      10:05:26",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "EUDA",
-        "halt_reason": "",
-        "title": "EUDA",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:58:44.486EUDAEUDA Health Hldgs Cl AOrd ShsNASDAQLUDP12/21/2026                    09:58:44                      10:03:44",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "SVAQ",
-        "halt_reason": "",
-        "title": "SVAQ",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:57:30.523SVAQSilicon Vlly Acq Cp Ord ANASDAQLUDP12/21/2026                    09:57:30                      10:02:30",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "CRIS",
-        "halt_reason": "",
-        "title": "CRIS",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:55:16.743CRISCuris Inc.NASDAQLUDP12/21/2026                    09:55:16                      10:00:16",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "MEGL",
-        "halt_reason": "",
-        "title": "MEGL",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:54:27.760MEGLMagic Emp Glb Ltd Ord ANASDAQLUDP12/21/2026                    09:54:27                      09:59:27",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "TVGN",
-        "halt_reason": "",
-        "title": "TVGN",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:46:41.320TVGNTevogen Inc Cmn StkNASDAQLUDP12/21/2026                    09:46:41                      09:51:41",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "BANL",
-        "halt_reason": "",
-        "title": "BANL",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:46:10.950BANLCBL International Lmtd Cl B OSNASDAQLUDP12/21/2026                    09:46:10                      09:51:10",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "CMND",
-        "halt_reason": "",
-        "title": "CMND",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:46:00.693CMNDClearmind Medicine Inc. CmnNASDAQLUDP12/21/2026                    09:46:00                      09:56:00",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "CNSP",
-        "halt_reason": "",
-        "title": "CNSP",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:45:02.746CNSPCNS Pharmaceuticals, Inc.CSNASDAQLUDP12/21/2026                    09:45:02                      09:50:02",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "MEGL",
-        "halt_reason": "",
-        "title": "MEGL",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:43:18.076MEGLMagic Emp Glb Ltd Ord ANASDAQLUDP12/21/2026                    09:43:18                      09:48:18",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "EUDA",
-        "halt_reason": "",
-        "title": "EUDA",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:41:54.843EUDAEUDA Health Hldgs Cl AOrd ShsNASDAQLUDP12/21/2026                    09:41:54                      09:46:54",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "WATS",
-        "halt_reason": "",
-        "title": "WATS",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:41:22.186WATSCorgi Battery Energy Storage Systems ETFNon NASDAQM12/21/2026                    09:46:22                      09:46:22",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "SVAQ",
-        "halt_reason": "",
-        "title": "SVAQ",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:40:59.203SVAQSilicon Vlly Acq Cp Ord ANASDAQLUDP12/21/2026                    09:40:59                      09:50:59",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "CSBR",
-        "halt_reason": "",
-        "title": "CSBR",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:40:08.666CSBRChampions Oncology Cm StNASDAQLUDP12/21/2026                    09:40:08                      09:45:08",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "LIS",
-        "halt_reason": "",
-        "title": "LIS",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:39:44.743LISLIS Technologies Inc. Com StkNASDAQLUDP12/21/2026                    09:39:44                      09:49:44",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "TVGN",
-        "halt_reason": "",
-        "title": "TVGN",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:38:46.470TVGNTevogen Inc Cmn StkNASDAQLUDP12/21/2026                    09:38:46                      09:43:46",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "WATS",
-        "halt_reason": "",
-        "title": "WATS",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:35:52.333WATSCorgi Battery Energy Storage Systems ETFNon NASDAQM12/21/2026                    09:40:52                      09:40:52",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "MEGX",
-        "halt_reason": "",
-        "title": "MEGX",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:35:15.213MEGXCorgi U.S. Mega-Cap Growth 2x Daily ETFNon NASDAQM12/21/2026                    09:40:15                      09:40:15",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "SKIL",
-        "halt_reason": "",
-        "title": "SKIL",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:35:08.776SKILSkillsoft Corp. Class A Common StockNYSEM12/21/2026                    09:40:28                      09:40:28",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "NANO",
-        "halt_reason": "",
-        "title": "NANO",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:34:15.690NANOForge Nano Holdings Inc. CSNASDAQLUDP12/21/2026                    09:34:15                      09:39:15",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "CSBR",
-        "halt_reason": "",
-        "title": "CSBR",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:33:58.633CSBRChampions Oncology Cm StNASDAQLUDP12/21/2026                    09:33:58                      09:38:58",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "MEGL",
-        "halt_reason": "",
-        "title": "MEGL",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:32:30.743MEGLMagic Emp Glb Ltd Ord ANASDAQLUDP12/21/2026                    09:32:30                      09:42:30",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "HOID",
-        "halt_reason": "",
-        "title": "HOID",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:30:45.383HOIDTuttle - Rareview Humanoid Robotics ETFNon NASDAQM12/21/2026                    09:35:45                      09:35:45",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "TROO",
-        "halt_reason": "",
-        "title": "TROO",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:30:43.766TROOTROOPS, Inc. Ord ShsNASDAQLUDP12/21/2026                    09:30:43                      09:35:43",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "CMND",
-        "halt_reason": "",
-        "title": "CMND",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:30:36.913CMNDClearmind Medicine Inc. CmnNASDAQLUDP12/21/2026                    09:30:36                      09:40:37",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "WATS",
-        "halt_reason": "",
-        "title": "WATS",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:30:32.326WATSCorgi Battery Energy Storage Systems ETFNon NASDAQM12/21/2026                    09:35:32                      09:35:32",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "SVAQ",
-        "halt_reason": "",
-        "title": "SVAQ",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:30:29.966SVAQSilicon Vlly Acq Cp Ord ANASDAQLUDP12/21/2026                    09:30:29                      09:40:29",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "ATER",
-        "halt_reason": "",
-        "title": "ATER",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:30:28.970ATERAterian, Inc. Cmn StkNASDAQLUDP12/21/2026                    09:30:28                      09:35:28",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "FHIL",
-        "halt_reason": "",
-        "title": "FHIL",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:30:26.696FHILFederated Hermes International Leaders ETFNon NASDAQM12/21/2026                    09:35:26                      09:35:26",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "IMC",
-        "halt_reason": "",
-        "title": "IMC",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    09:30:26.050IMCIMC Rare Earths Ltd Ordinary SharesAMEXM12/21/2026                    09:48:25                      09:48:25",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "CRIS",
-        "halt_reason": "",
-        "title": "CRIS",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/21/2026                    08:55:00.000CRISCuris Inc.NASDAQT312/21/2026                    09:45:00                      09:50:00",
-        "published": "Mon, 21 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "RETO",
-        "halt_reason": "",
-        "title": "RETO",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.076RETOReTo Eco-Solutions Cl A Shs NASDAQM112/21/2026                    08:00:00                      08:00:00",
-        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "APVO",
-        "halt_reason": "",
-        "title": "APVO",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.050APVOAptevo Therapeutics NASDAQM112/21/2026                    08:00:00                      08:00:00",
-        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "BTTC",
-        "halt_reason": "",
-        "title": "BTTC",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.070BTTCBlack Titan Corp OrdNASDAQM112/21/2026                    08:00:00                      08:00:00",
-        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "CDT",
-        "halt_reason": "",
-        "title": "CDT",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.073CDTCDT Equity Inc. Common StockNASDAQM112/21/2026                    08:00:00                      08:00:00",
-        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "SXTC",
-        "halt_reason": "",
-        "title": "SXTC",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.103SXTCChina SXT Pharma Class A OrdsNASDAQM112/21/2026                    08:00:00                      08:00:00",
-        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "PWCM",
-        "halt_reason": "",
-        "title": "PWCM",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.063PWCMPowerCompute Inc CmnNASDAQM112/21/2026                    08:00:00                      08:00:00",
-        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "OLB",
-        "halt_reason": "",
-        "title": "OLB",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.036OLBThe OLB Group, Inc. Common StkNASDAQM112/21/2026                    08:00:00                      08:00:00",
-        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "BMGL",
-        "halt_reason": "",
-        "title": "BMGL",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.066BMGLBasel Medical Group Ltd Ord ShNASDAQM112/21/2026                    08:00:00                      08:00:00",
-        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "VGAS",
-        "halt_reason": "",
-        "title": "VGAS",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.120VGASVerde Clean Fuels, Inc.NASDAQM112/21/2026                    08:00:00                      08:00:00",
-        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "QNME",
-        "halt_reason": "",
-        "title": "QNME",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.066QNMEQuanome Technologies, Inc. CmnNASDAQM112/21/2026                    08:00:00                      08:00:00",
-        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "IZM",
-        "halt_reason": "",
-        "title": "IZM",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.123IZMICZOOM Group Inc.NASDAQM112/21/2026                    08:00:00                      08:00:00",
-        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "BOLD",
-        "halt_reason": "",
-        "title": "BOLD",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.066BOLDBoundless Bio, Inc.NASDAQM112/21/2026                    08:00:00                      08:00:00",
-        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "TRNR",
-        "halt_reason": "",
-        "title": "TRNR",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.113TRNRInteractive Strength Inc. CmNASDAQM112/21/2026                    08:00:00                      08:00:00",
-        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "MTEK",
-        "halt_reason": "",
-        "title": "MTEK",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.133MTEKMaris-Tech Ltd. Ord ShNASDAQM112/21/2026                    08:00:00                      08:00:00",
-        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "MTEKW",
-        "halt_reason": "",
-        "title": "MTEKW",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/20/2026                    20:56:00.133MTEKWMaris-Tech Ltd. WarrantsNASDAQM112/21/2026                    08:00:00                      08:00:00",
-        "published": "Sun, 20 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "TANH",
-        "halt_reason": "",
-        "title": "TANH",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/18/2026                    10:12:04.443TANHTantech Hldgs Cmn A SharesNASDAQT12",
-        "published": "Fri, 18 Dec 2026 05:00:00 GMT"
       },
       {
         "ticker": "NCTY",
@@ -1031,18 +487,18 @@
         "published": "Fri, 18 Dec 2026 05:00:00 GMT"
       },
       {
+        "ticker": "TANH",
+        "halt_reason": "",
+        "title": "TANH",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/18/2026                    10:12:04.443TANHTantech Hldgs Cmn A SharesNASDAQT12",
+        "published": "Fri, 18 Dec 2026 05:00:00 GMT"
+      },
+      {
         "ticker": "CNEY",
         "halt_reason": "",
         "title": "CNEY",
         "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/18/2026                    09:12:38.060CNEYCN Energy Group A Ord ShNASDAQT12",
         "published": "Fri, 18 Dec 2026 05:00:00 GMT"
-      },
-      {
-        "ticker": "MKTX",
-        "halt_reason": "",
-        "title": "MKTX",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/17/2026                    19:50:00.000MKTXMarketAxess Holdings IncNASDAQD12/21/2026                    00:00:01                      00:00:01",
-        "published": "Thu, 17 Dec 2026 05:00:00 GMT"
       },
       {
         "ticker": "MGN",
@@ -1071,13 +527,6 @@
         "title": "MAGH",
         "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/04/2025                    19:50:00MAGHMagnitude International Ltd OSNASDAQT12",
         "published": "Thu, 04 Dec 2025 05:00:00 GMT"
-      },
-      {
-        "ticker": "LAWR",
-        "halt_reason": "",
-        "title": "LAWR",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time10/22/2025                    19:50:00.000LAWRRobot Consulting ADSNASDAQD12/21/2026                    00:00:01                      00:00:01",
-        "published": "Wed, 22 Oct 2025 04:00:00 GMT"
       },
       {
         "ticker": "PC",
