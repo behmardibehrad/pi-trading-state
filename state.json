@@ -1,13 +1,13 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-22T14:35:00.229910+00:00",
+    "generated_at": "2026-12-22T14:40:00.232147+00:00",
     "session_phase": "rth"
   },
   "scanner": {
     "pi_candidates": [],
     "scanner_file": "scan_20261222_143001.json",
-    "scanner_age_seconds": 299,
+    "scanner_age_seconds": 599,
     "market_context": {
       "SPY": {
         "price": 728.55,
@@ -180,45 +180,45 @@
         "symbol": "SPY",
         "label": "S&P 500",
         "proxy_for": "ES futures / SPX",
-        "last": 727.48,
+        "last": 727.53,
         "prev_close": 731.55,
-        "change_pct": -0.56,
+        "change_pct": -0.55,
         "day_high": 728.86,
         "day_low": 727.09,
-        "volume": 20281
+        "volume": 38226
       },
       {
         "symbol": "QQQ",
         "label": "Nasdaq 100",
         "proxy_for": "NQ futures / NDX",
-        "last": 668.44,
+        "last": 667.65,
         "prev_close": 677.97,
-        "change_pct": -1.41,
+        "change_pct": -1.52,
         "day_high": 670.22,
-        "day_low": 667.69,
-        "volume": 13847
+        "day_low": 667.61,
+        "volume": 28984
       },
       {
         "symbol": "DIA",
         "label": "Dow Jones",
         "proxy_for": "YM futures / DJIA",
-        "last": 497.1,
+        "last": 497.39,
         "prev_close": 497.3,
-        "change_pct": -0.04,
+        "change_pct": 0.02,
         "day_high": 498.02,
-        "day_low": 497.1,
-        "volume": 1666
+        "day_low": 497.08,
+        "volume": 1926
       },
       {
         "symbol": "IWM",
         "label": "Russell 2000",
         "proxy_for": "RTY futures / RUT",
-        "last": 266.56,
+        "last": 266.51,
         "prev_close": 267.59,
-        "change_pct": -0.38,
+        "change_pct": -0.4,
         "day_high": 267.15,
-        "day_low": 266.46,
-        "volume": 41346
+        "day_low": 266.25,
+        "volume": 60594
       }
     ],
     "commodities": [
@@ -226,34 +226,34 @@
         "symbol": "USO",
         "label": "Oil (WTI proxy)",
         "proxy_for": "WTI crude",
-        "last": 141.68,
+        "last": 141.49,
         "prev_close": 138.0,
-        "change_pct": 2.67,
+        "change_pct": 2.53,
         "day_high": 142.11,
-        "day_low": 141.68,
-        "volume": 1045
+        "day_low": 141.48,
+        "volume": 2358
       },
       {
         "symbol": "UNG",
         "label": "Natural gas",
         "proxy_for": "NG futures",
-        "last": 10.44,
+        "last": 10.4,
         "prev_close": 10.18,
-        "change_pct": 2.55,
+        "change_pct": 2.16,
         "day_high": 10.44,
         "day_low": 10.38,
-        "volume": 17904
+        "volume": 28975
       },
       {
         "symbol": "GLD",
         "label": "Gold",
         "proxy_for": "Gold futures",
-        "last": 329.1,
+        "last": 329.04,
         "prev_close": 331.31,
-        "change_pct": -0.67,
+        "change_pct": -0.69,
         "day_high": 329.48,
-        "day_low": 328.96,
-        "volume": 1724
+        "day_low": 328.89,
+        "volume": 2601
       }
     ],
     "vol_and_dollar": [
@@ -261,34 +261,34 @@
         "symbol": "VIXY",
         "label": "VIX (proxy)",
         "proxy_for": "^VIX (imperfect \u2014 VIX ETF has decay)",
-        "last": 18.45,
+        "last": 18.37,
         "prev_close": 18.12,
-        "change_pct": 1.82,
+        "change_pct": 1.38,
         "day_high": 18.47,
         "day_low": 18.36,
-        "volume": 1831
+        "volume": 3730
       },
       {
         "symbol": "UUP",
         "label": "US Dollar",
         "proxy_for": "DXY",
-        "last": 29.68,
-        "prev_close": 30.48,
-        "change_pct": -2.62,
-        "day_high": 29.7,
-        "day_low": 29.64,
-        "volume": 110104
+        "last": 29.66,
+        "prev_close": 29.68,
+        "change_pct": -0.07,
+        "day_high": 29.66,
+        "day_low": 29.66,
+        "volume": 733
       },
       {
         "symbol": "TLT",
         "label": "20Y Treasuries",
         "proxy_for": "Long bonds \u2014 inverse to long yields",
-        "last": 80.03,
+        "last": 80.0,
         "prev_close": 79.98,
-        "change_pct": 0.06,
+        "change_pct": 0.03,
         "day_high": 80.03,
         "day_low": 79.95,
-        "volume": 34945
+        "volume": 39554
       }
     ],
     "asia": [
@@ -296,45 +296,45 @@
         "symbol": "EWJ",
         "label": "Japan",
         "proxy_for": "Nikkei / TOPIX",
-        "last": 89.32,
+        "last": 89.35,
         "prev_close": 89.43,
-        "change_pct": -0.12,
-        "day_high": 89.32,
+        "change_pct": -0.09,
+        "day_high": 89.38,
         "day_low": 89.18,
-        "volume": 5324
+        "volume": 9590
       },
       {
         "symbol": "FXI",
         "label": "China large-cap",
         "proxy_for": "HSI / CSI300",
-        "last": 30.93,
+        "last": 30.94,
         "prev_close": 30.88,
-        "change_pct": 0.16,
-        "day_high": 30.95,
+        "change_pct": 0.19,
+        "day_high": 30.97,
         "day_low": 30.9,
-        "volume": 49167
+        "volume": 91906
       },
       {
         "symbol": "EWY",
         "label": "South Korea",
         "proxy_for": "KOSPI",
-        "last": 123.53,
+        "last": 123.71,
         "prev_close": 127.01,
-        "change_pct": -2.74,
-        "day_high": 123.64,
+        "change_pct": -2.6,
+        "day_high": 123.97,
         "day_low": 123.16,
-        "volume": 25010
+        "volume": 40534
       },
       {
         "symbol": "EWT",
         "label": "Taiwan",
         "proxy_for": "TAIEX",
-        "last": 75.48,
+        "last": 75.55,
         "prev_close": 79.14,
-        "change_pct": -4.62,
-        "day_high": 75.65,
+        "change_pct": -4.54,
+        "day_high": 75.71,
         "day_low": 75.3,
-        "volume": 36441
+        "volume": 62120
       }
     ],
     "europe": [
@@ -347,18 +347,18 @@
         "change_pct": 0.58,
         "day_high": 40.2,
         "day_low": 40.2,
-        "volume": 213
+        "volume": 215
       },
       {
         "symbol": "EWU",
         "label": "UK",
         "proxy_for": "FTSE 100",
-        "last": 45.33,
-        "prev_close": 44.91,
-        "change_pct": 0.94,
-        "day_high": 45.41,
-        "day_low": 44.98,
-        "volume": 95583
+        "last": 45.49,
+        "prev_close": 45.33,
+        "change_pct": 0.35,
+        "day_high": 45.51,
+        "day_low": 45.49,
+        "volume": 300
       },
       {
         "symbol": "EWQ",
@@ -378,9 +378,9 @@
         "last": 83.8,
         "prev_close": 83.55,
         "change_pct": 0.3,
-        "day_high": 83.8,
+        "day_high": 83.81,
         "day_low": 83.58,
-        "volume": 2268
+        "volume": 3369
       }
     ],
     "sectors_extra": [
@@ -388,62 +388,97 @@
         "symbol": "XLE",
         "label": "Energy",
         "proxy_for": "Sector",
-        "last": 61.18,
+        "last": 61.45,
         "prev_close": 60.55,
-        "change_pct": 1.04,
-        "day_high": 61.4,
+        "change_pct": 1.49,
+        "day_high": 61.43,
         "day_low": 61.14,
-        "volume": 197953
+        "volume": 239764
       },
       {
         "symbol": "XLF",
         "label": "Financials",
         "proxy_for": "Sector",
-        "last": 55.13,
+        "last": 55.2,
         "prev_close": 54.93,
-        "change_pct": 0.36,
+        "change_pct": 0.49,
         "day_high": 55.28,
         "day_low": 55.08,
-        "volume": 79605
+        "volume": 108724
       },
       {
         "symbol": "XLI",
         "label": "Industrials",
         "proxy_for": "Sector",
-        "last": 166.2,
+        "last": 166.31,
         "prev_close": 166.8,
-        "change_pct": -0.36,
+        "change_pct": -0.29,
         "day_high": 166.39,
         "day_low": 165.87,
-        "volume": 6655
+        "volume": 13643
       },
       {
         "symbol": "SMH",
         "label": "Semis",
         "proxy_for": "PHLX SOX proxy",
-        "last": 442.41,
+        "last": 443.5,
         "prev_close": 465.8,
-        "change_pct": -5.02,
-        "day_high": 444.7,
+        "change_pct": -4.79,
+        "day_high": 445.25,
         "day_low": 440.39,
-        "volume": 13638
+        "volume": 20380
       },
       {
         "symbol": "XLK",
         "label": "Technology",
         "proxy_for": "Sector",
-        "last": 164.22,
+        "last": 164.39,
         "prev_close": 168.52,
-        "change_pct": -2.55,
+        "change_pct": -2.45,
         "day_high": 164.98,
         "day_low": 164.01,
-        "volume": 14533
+        "volume": 24647
       }
     ]
   },
   "halts": {
     "fetch_status": "ok",
     "halts_today": [
+      {
+        "ticker": "WTG",
+        "halt_reason": "",
+        "title": "WTG",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/22/2026                    09:38:04.426WTGWintergrn Acq Cp OrdNASDAQLUDP12/22/2026                    09:38:04",
+        "published": "Tue, 22 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "PMAX",
+        "halt_reason": "",
+        "title": "PMAX",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/22/2026                    09:37:00.100PMAXPowell Max Ltd Cl A Ord ShsNASDAQLUDP12/22/2026                    09:37:00",
+        "published": "Tue, 22 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "ELOG",
+        "halt_reason": "",
+        "title": "ELOG",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/22/2026                    09:35:39.983ELOGEastern International Ord ShNASDAQLUDP12/22/2026                    09:35:39",
+        "published": "Tue, 22 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "EZGO",
+        "halt_reason": "",
+        "title": "EZGO",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/22/2026                    09:35:32.533EZGOEZGO Technologies Ltd. Or ShNASDAQLUDP12/22/2026                    09:35:32",
+        "published": "Tue, 22 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "SVAQU",
+        "halt_reason": "",
+        "title": "SVAQU",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/22/2026                    09:35:20.516SVAQUSilicon Valley Acquisition CorNASDAQLUDP12/22/2026                    09:35:20",
+        "published": "Tue, 22 Dec 2026 05:00:00 GMT"
+      },
       {
         "ticker": "AATD",
         "halt_reason": "",
@@ -455,14 +490,14 @@
         "ticker": "ELOG",
         "halt_reason": "",
         "title": "ELOG",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/22/2026                    09:30:23.436ELOGEastern International Ord ShNASDAQLUDP12/22/2026                    09:30:23",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/22/2026                    09:30:23.436ELOGEastern International Ord ShNASDAQLUDP12/22/2026                    09:30:23                      09:35:23",
         "published": "Tue, 22 Dec 2026 05:00:00 GMT"
       },
       {
         "ticker": "EZGO",
         "halt_reason": "",
         "title": "EZGO",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/22/2026                    09:30:16.136EZGOEZGO Technologies Ltd. Or ShNASDAQLUDP12/22/2026                    09:30:16",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/22/2026                    09:30:16.136EZGOEZGO Technologies Ltd. Or ShNASDAQLUDP12/22/2026                    09:30:16                      09:35:16",
         "published": "Tue, 22 Dec 2026 05:00:00 GMT"
       },
       {
