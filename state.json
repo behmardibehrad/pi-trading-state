@@ -1,13 +1,13 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-29T13:20:00.200431+00:00",
+    "generated_at": "2026-12-29T13:25:00.196475+00:00",
     "session_phase": "premarket"
   },
   "scanner": {
     "pi_candidates": [],
     "scanner_file": "scan_20261229_123001.json",
-    "scanner_age_seconds": 2999,
+    "scanner_age_seconds": 3299,
     "market_context": {},
     "filters": {
       "min_change_pct": 1.5,
@@ -35,7 +35,7 @@
     "econ_data_today": null,
     "fetch_status": {
       "earnings": "ok",
-      "economic": "failed: The read operation timed out"
+      "economic": "failed: forbidden: {\"error\":\"You don't have access to this resource.\"}"
     }
   },
   "macro": {
@@ -56,9 +56,9 @@
         "symbol": "QQQ",
         "label": "Nasdaq 100",
         "proxy_for": "NQ futures / NDX",
-        "last": 677.41,
+        "last": 677.55,
         "prev_close": 680.77,
-        "change_pct": -0.49,
+        "change_pct": -0.47,
         "day_high": 679.33,
         "day_low": 672.2,
         "volume": 274826
@@ -102,9 +102,9 @@
         "symbol": "UNG",
         "label": "Natural gas",
         "proxy_for": "NG futures",
-        "last": 8.92,
+        "last": 8.98,
         "prev_close": 10.13,
-        "change_pct": -11.94,
+        "change_pct": -11.35,
         "day_high": 9.11,
         "day_low": 8.87,
         "volume": 1796492
@@ -148,9 +148,9 @@
         "symbol": "TLT",
         "label": "20Y Treasuries",
         "proxy_for": "Long bonds \u2014 inverse to long yields",
-        "last": 79.32,
+        "last": 79.41,
         "prev_close": 79.68,
-        "change_pct": -0.45,
+        "change_pct": -0.34,
         "day_high": 79.86,
         "day_low": 79.49,
         "volume": 802635
