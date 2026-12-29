@@ -1,13 +1,13 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-29T13:15:00.201209+00:00",
+    "generated_at": "2026-12-29T13:20:00.200431+00:00",
     "session_phase": "premarket"
   },
   "scanner": {
     "pi_candidates": [],
     "scanner_file": "scan_20261229_123001.json",
-    "scanner_age_seconds": 2699,
+    "scanner_age_seconds": 2999,
     "market_context": {},
     "filters": {
       "min_change_pct": 1.5,
@@ -35,7 +35,7 @@
     "econ_data_today": null,
     "fetch_status": {
       "earnings": "ok",
-      "economic": "failed: forbidden: {\"error\":\"You don't have access to this resource.\"}"
+      "economic": "failed: The read operation timed out"
     }
   },
   "macro": {
@@ -56,9 +56,9 @@
         "symbol": "QQQ",
         "label": "Nasdaq 100",
         "proxy_for": "NQ futures / NDX",
-        "last": 677.52,
+        "last": 677.41,
         "prev_close": 680.77,
-        "change_pct": -0.48,
+        "change_pct": -0.49,
         "day_high": 679.33,
         "day_low": 672.2,
         "volume": 274826
@@ -148,9 +148,9 @@
         "symbol": "TLT",
         "label": "20Y Treasuries",
         "proxy_for": "Long bonds \u2014 inverse to long yields",
-        "last": 79.42,
+        "last": 79.32,
         "prev_close": 79.68,
-        "change_pct": -0.33,
+        "change_pct": -0.45,
         "day_high": 79.86,
         "day_low": 79.49,
         "volume": 802635
