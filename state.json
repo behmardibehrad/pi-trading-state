@@ -1,14 +1,27 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-29T13:30:00.249312+00:00",
+    "generated_at": "2026-12-29T13:35:00.232226+00:00",
     "session_phase": "premarket"
   },
   "scanner": {
     "pi_candidates": [],
-    "scanner_file": "scan_20261229_123001.json",
-    "scanner_age_seconds": 3599,
-    "market_context": {},
+    "scanner_file": "scan_20261229_133001.json",
+    "scanner_age_seconds": 299,
+    "market_context": {
+      "QQQ": {
+        "price": 677.54,
+        "change_pct": -0.17,
+        "day_high": 677.54,
+        "day_low": 677.54
+      },
+      "XLI": {
+        "price": 169.5,
+        "change_pct": -0.1,
+        "day_high": 169.5,
+        "day_low": 169.5
+      }
+    },
     "filters": {
       "min_change_pct": 1.5,
       "min_volume_ratio": 2.0,
@@ -56,9 +69,9 @@
         "symbol": "QQQ",
         "label": "Nasdaq 100",
         "proxy_for": "NQ futures / NDX",
-        "last": 677.54,
+        "last": 677.42,
         "prev_close": 680.77,
-        "change_pct": -0.47,
+        "change_pct": -0.49,
         "day_high": 679.33,
         "day_low": 672.2,
         "volume": 274826
@@ -286,9 +299,9 @@
         "symbol": "SMH",
         "label": "Semis",
         "proxy_for": "PHLX SOX proxy",
-        "last": 451.85,
+        "last": 448.5,
         "prev_close": 448.71,
-        "change_pct": 0.7,
+        "change_pct": -0.05,
         "day_high": 453.76,
         "day_low": 440.62,
         "volume": 240082
