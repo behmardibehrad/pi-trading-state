@@ -1,13 +1,13 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-30T21:40:00.201653+00:00",
+    "generated_at": "2026-12-30T21:45:00.226716+00:00",
     "session_phase": "afterhours"
   },
   "scanner": {
     "pi_candidates": [],
     "scanner_file": "scan_20261230_213001.json",
-    "scanner_age_seconds": 599,
+    "scanner_age_seconds": 899,
     "market_context": {
       "SPY": {
         "price": 729.86,
@@ -124,12 +124,12 @@
         "symbol": "SPY",
         "label": "S&P 500",
         "proxy_for": "ES futures / SPX",
-        "last": 729.86,
+        "last": 729.65,
         "prev_close": 736.21,
-        "change_pct": -0.86,
+        "change_pct": -0.89,
         "day_high": 736.92,
         "day_low": 726.96,
-        "volume": 937150
+        "volume": 937245
       },
       {
         "symbol": "QQQ",
@@ -157,12 +157,12 @@
         "symbol": "IWM",
         "label": "Russell 2000",
         "proxy_for": "RTY futures / RUT",
-        "last": 262.6,
+        "last": 262.52,
         "prev_close": 266.56,
-        "change_pct": -1.49,
+        "change_pct": -1.52,
         "day_high": 266.82,
         "day_low": 261.5,
-        "volume": 798204
+        "volume": 798684
       }
     ],
     "commodities": [
@@ -251,12 +251,12 @@
         "symbol": "FXI",
         "label": "China large-cap",
         "proxy_for": "HSI / CSI300",
-        "last": 31.41,
+        "last": 31.39,
         "prev_close": 31.21,
-        "change_pct": 0.64,
+        "change_pct": 0.58,
         "day_high": 31.73,
         "day_low": 31.45,
-        "volume": 752170
+        "volume": 753690
       },
       {
         "symbol": "EWY",
@@ -388,6 +388,27 @@
   "halts": {
     "fetch_status": "ok",
     "halts_today": [
+      {
+        "ticker": "SIMAW",
+        "halt_reason": "",
+        "title": "SIMAW",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/30/2026                    16:42:43.346SIMAWSIM Acq Cp I WtNASDAQT1",
+        "published": "Wed, 30 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "SIMA",
+        "halt_reason": "",
+        "title": "SIMA",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/30/2026                    16:42:43.346SIMASIM Acq Cp I Ord ANASDAQT1",
+        "published": "Wed, 30 Dec 2026 05:00:00 GMT"
+      },
+      {
+        "ticker": "SIMAU",
+        "halt_reason": "",
+        "title": "SIMAU",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/30/2026                    16:42:43.346SIMAUSIM Acq Cp I UtNASDAQT1",
+        "published": "Wed, 30 Dec 2026 05:00:00 GMT"
+      },
       {
         "ticker": "SFWL",
         "halt_reason": "",
