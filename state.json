@@ -1,14 +1,39 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-31T13:30:00.214614+00:00",
+    "generated_at": "2026-12-31T13:35:00.227851+00:00",
     "session_phase": "premarket"
   },
   "scanner": {
     "pi_candidates": [],
-    "scanner_file": "scan_20261231_123001.json",
-    "scanner_age_seconds": 3599,
-    "market_context": {},
+    "scanner_file": "scan_20261231_133001.json",
+    "scanner_age_seconds": 299,
+    "market_context": {
+      "QQQ": {
+        "price": 665.61,
+        "change_pct": -0.58,
+        "day_high": 665.61,
+        "day_low": 665.61
+      },
+      "IWM": {
+        "price": 261.34,
+        "change_pct": -0.42,
+        "day_high": 261.34,
+        "day_low": 261.34
+      },
+      "XLE": {
+        "price": 63.73,
+        "change_pct": 1.69,
+        "day_high": 63.73,
+        "day_low": 63.73
+      },
+      "XLK": {
+        "price": 164.06,
+        "change_pct": -0.78,
+        "day_high": 164.06,
+        "day_low": 164.06
+      }
+    },
     "filters": {
       "min_change_pct": 1.5,
       "min_volume_ratio": 2.0,
@@ -44,9 +69,9 @@
         "symbol": "QQQ",
         "label": "Nasdaq 100",
         "proxy_for": "NQ futures / NDX",
-        "last": 665.61,
+        "last": 666.13,
         "prev_close": 674.69,
-        "change_pct": -1.35,
+        "change_pct": -1.27,
         "day_high": 677.81,
         "day_low": 665.44,
         "volume": 394087
@@ -66,9 +91,9 @@
         "symbol": "IWM",
         "label": "Russell 2000",
         "proxy_for": "RTY futures / RUT",
-        "last": 261.34,
+        "last": 261.39,
         "prev_close": 266.56,
-        "change_pct": -1.96,
+        "change_pct": -1.94,
         "day_high": 266.82,
         "day_low": 261.5,
         "volume": 798684
@@ -136,9 +161,9 @@
         "symbol": "TLT",
         "label": "20Y Treasuries",
         "proxy_for": "Long bonds \u2014 inverse to long yields",
-        "last": 78.45,
+        "last": 78.35,
         "prev_close": 79.44,
-        "change_pct": -1.25,
+        "change_pct": -1.37,
         "day_high": 79.42,
         "day_low": 79.14,
         "volume": 1130435
@@ -301,7 +326,7 @@
         "ticker": "INBS",
         "halt_reason": "",
         "title": "INBS",
-        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/31/2026                    08:25:00.000INBSIntelligent Bio Solutions Inc.NASDAQT1",
+        "description": "Halt DateHalt TimeIssue SymbolIssue NameMarketReason CodePause Threshold PriceResumption DateResumption Quote TimeResumption Trade Time12/31/2026                    08:25:00.000INBSIntelligent Bio Solutions Inc.NASDAQT312/31/2026                    08:55:00                      09:00:00",
         "published": "Thu, 31 Dec 2026 05:00:00 GMT"
       },
       {
