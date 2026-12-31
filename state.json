@@ -1,25 +1,37 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-31T14:00:00.247217+00:00",
+    "generated_at": "2026-12-31T14:05:00.223355+00:00",
     "session_phase": "premarket"
   },
   "scanner": {
     "pi_candidates": [],
-    "scanner_file": "scan_20261231_133001.json",
-    "scanner_age_seconds": 1799,
+    "scanner_file": "scan_20261231_140001.json",
+    "scanner_age_seconds": 299,
     "market_context": {
+      "SPY": {
+        "price": 727.34,
+        "change_pct": -0.31,
+        "day_high": 727.34,
+        "day_low": 727.34
+      },
       "QQQ": {
-        "price": 665.61,
-        "change_pct": -0.58,
-        "day_high": 665.61,
-        "day_low": 665.61
+        "price": 666.08,
+        "change_pct": -0.51,
+        "day_high": 666.08,
+        "day_low": 666.08
       },
       "IWM": {
-        "price": 261.34,
-        "change_pct": -0.42,
-        "day_high": 261.34,
-        "day_low": 261.34
+        "price": 261.48,
+        "change_pct": -0.36,
+        "day_high": 261.48,
+        "day_low": 261.48
+      },
+      "DIA": {
+        "price": 496.81,
+        "change_pct": -0.41,
+        "day_high": 496.81,
+        "day_low": 496.81
       },
       "XLE": {
         "price": 63.73,
@@ -32,6 +44,12 @@
         "change_pct": -0.78,
         "day_high": 164.06,
         "day_low": 164.06
+      },
+      "SMH": {
+        "price": 434.93,
+        "change_pct": -0.6,
+        "day_high": 434.93,
+        "day_low": 434.93
       }
     },
     "filters": {
@@ -58,9 +76,9 @@
         "symbol": "SPY",
         "label": "S&P 500",
         "proxy_for": "ES futures / SPX",
-        "last": 727.34,
+        "last": 727.8,
         "prev_close": 736.21,
-        "change_pct": -1.2,
+        "change_pct": -1.14,
         "day_high": 736.92,
         "day_low": 726.96,
         "volume": 937245
@@ -91,9 +109,9 @@
         "symbol": "IWM",
         "label": "Russell 2000",
         "proxy_for": "RTY futures / RUT",
-        "last": 261.48,
+        "last": 261.55,
         "prev_close": 266.56,
-        "change_pct": -1.91,
+        "change_pct": -1.88,
         "day_high": 266.82,
         "day_low": 261.5,
         "volume": 798684
@@ -115,9 +133,9 @@
         "symbol": "UNG",
         "label": "Natural gas",
         "proxy_for": "NG futures",
-        "last": 8.6,
+        "last": 8.54,
         "prev_close": 9.05,
-        "change_pct": -4.97,
+        "change_pct": -5.64,
         "day_high": 9.0,
         "day_low": 8.85,
         "volume": 1656168
@@ -161,9 +179,9 @@
         "symbol": "TLT",
         "label": "20Y Treasuries",
         "proxy_for": "Long bonds \u2014 inverse to long yields",
-        "last": 78.49,
+        "last": 78.48,
         "prev_close": 79.44,
-        "change_pct": -1.2,
+        "change_pct": -1.21,
         "day_high": 79.42,
         "day_low": 79.14,
         "volume": 1130435
